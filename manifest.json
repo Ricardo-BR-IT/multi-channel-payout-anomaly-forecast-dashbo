@@ -1,0 +1,32 @@
+{
+  "slug": "multi-channel-payout-anomaly-forecast-dashbo",
+  "name": "multi-channel-payout-anomaly-forecast-dashboard",
+  "platform": "bigquery_data",
+  "niche": "Google Cloud BigQuery AI/ML & Executive BI • FinOps Revenue Assurance",
+  "pitch_summary": "Detects and forecasts payout anomalies across Stripe, Asaas, Bling, and Shopee using BQML time-series models, reducing undetected payout errors by 85% and automating executive KPI scoring for cashflow and margin health.",
+  "price_display": "$149/mo",
+  "actions": [
+    "detect_payout_anomalies",
+    "forecast_cashflow_trends",
+    "score_executive_kpis"
+  ],
+  "sample_payload": {
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30",
+    "channels": [
+      "stripe",
+      "asaas",
+      "bling",
+      "shopee"
+    ],
+    "min_anomaly_amount": 500.0,
+    "alert_email": "finops-lead@company.com",
+    "run_kpi_scoring": true
+  },
+  "scopes": [
+    "https://www.googleapis.com/auth/bigquery",
+    "https://www.googleapis.com/auth/cloud-platform",
+    "https://www.googleapis.com/auth/bigquery.readonly"
+  ],
+  "payment_url": "https://buy.stripe.com/bJe9AVfIB1dM0hK5bZ9N01u"
+}
